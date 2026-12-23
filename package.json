@@ -24,7 +24,7 @@
 	},
 	"dependencies": {
 		"@companion-module/base": "~2.1.2",
-		"es-toolkit": "^1.49.0",
+		"es-toolkit": "^1.53.1",
 		"p-queue": "~9.3.2",
 		"pastebin-api": "^7.0.0"
 	},
